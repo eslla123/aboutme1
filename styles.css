@@ -429,12 +429,6 @@ body.dark-mode .contact textarea {
   padding: 4px;
   border: 2px solid var(--ink);
 }
-.food-grid {
-  display: flex !important;
-  justify-content: center !important;
-  align-items: flex-start !important;
-  flex-wrap: wrap !important;
-}
 
 .food-card {
   margin: 0 !important;
