@@ -18,37 +18,47 @@
     </nav>
     <button id="theme-button" type="button" aria-pressed="false">🌙 Dark mode</button>
   </header>
- <main id="top">
-    <section class="section" id="favorites">
-      <p class="small-heading">THINGS I ENJOY</p>
-      <h1>My favorites</h1>
-      <div class="cards">
-        <article class="card pink">
-          <h2>Cartoons and shows</h2>
-          <p>Comfort shows, rewatchable series, and anything I can binge without getting bored—I can talk about them for hours.</p>
-        </article>
-        <article class="card yellow">
-          <h2>Music, books or games</h2>
-          <p>Late-night playlists, page-turners when I’m in the mood to read, and cozy distractions when I want to unwind.</p>
-        </article>
-        <article class="card blue">
-          <h2>Free-time activity</h2>
-          <p>If sleeping was a sport, I would have a hundred gold medals. I stay up watching TikTok, too!</p>
-        </article>
+
+  <main id="top">
+    <section class="intro" id="about">
+      <div>
+        <p class="small-heading">A LITTLE ABOUT ME</p>
+        <h1>Hi, I’m <span>Ursula Kudebong</span>!</h1>
+        <p>I enjoy relaxing, I can talk about my favorite shows for ages, and I’m happiest when I have good food and a movie to watch.</p>
+        <div class="hero-actions">
+          <a class="button" href="favorites.html">See favorites &amp; highlights</a>
+          <a class="button secondary-btn" href="#contact">Send a note</a>
+        </div>
+      </div>
+      <div class="picture-box">
+        <img src="me.jpg.jpg" alt="Ursula smiling in a casual photo" class="profile-photo">
+        <p>YES, THAT'S ME</p>
+      </div>
       </div>
     </section>
 
-    <section class="section" id="highlights">
-      <p class="small-heading">A FEW EXTRA THINGS</p>
-      <h2>My highlights</h2>
-      <div class="cards" id="project-list" aria-live="polite"></div>
+    <section class="more" id="more">
+      <p class="small-heading">A FEW MORE DETAILS</p>
+      <h2>Something people might not know about me</h2>
+      <p>I like sleeping, eating Indomie, sleeping again, sometimes reading, and being a couch potato. I also enjoy watching movies and staying up on TikTok.</p>
     </section>
+    <section class="contact" id="contact">
+      <h2>Thanks for visiting!</h2>
+      <p>Want to say hello? Fill this in to open an email draft.</p>
+      <form id="contact-form" novalidate>
+        <label for="visitor-name">Your name</label>
+        <input id="visitor-name" name="name" type="text" autocomplete="name" required>
 
-    <section class="more fact-box">
-      <p class="small-heading">A RANDOM SURPRISE</p>
-      <h2>Random fact</h2>
-      <p id="fact-text">Press the button to discover a random fact.</p>
-      <button class="button" id="fact-button" type="button">Get a random fact</button>
+        <label for="visitor-email">Your email</label>
+        <input id="visitor-email" name="email" type="email" autocomplete="email" required>
+
+        <label for="visitor-message">Your message</label>
+        <textarea id="visitor-message" name="message" rows="4" minlength="10" required></textarea>
+        <p id="message-count" class="message-count">0 characters (10 minimum)</p>
+
+        <button class="button" type="submit">Create email draft</button>
+        <p id="form-feedback" role="status" aria-live="polite"></p>
+      </form>
     </section>
   </main>
 
