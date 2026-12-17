@@ -429,15 +429,40 @@ body.dark-mode .contact textarea {
   padding: 4px;
   border: 2px solid var(--ink);
 }
+.food-grid {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: flex-start !important;
+  flex-wrap: wrap !important;
+  gap: 14px !important;
+  margin-top: 12px !important;
+}
+
+.food-card {
+  margin: 0 !important;
+  padding: 0 !important;
+  border: none !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  text-align: center !important;
+}
+
 .food-card img {
-  width: 260px;
-  max-width: 200%;
-  height: 210px;
-  object-fit: cover;
-  display: block;
+  width: 220px !important;
+  height: 175px !important;
+  object-fit: cover !important;
+  display: block !important;
+  border: none !important;
+  padding: 0 !important;
+  background: transparent !important;
+  border-radius: 16px !important;
+  box-shadow: 0 6px 14px rgba(41, 36, 58, 0.14) !important;
+}
+#food,
+#cozy-mode,
+#cartoons {
+  padding-top: 28px !important;
+  padding-bottom: 28px !important;
+  max-width: 780px;
   margin: 0 auto;
-  background: #ffffff;
-  border-radius: 12px;
-  padding: 4px;
-  border: 2px solid var(--ink);
 }
