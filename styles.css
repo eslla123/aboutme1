@@ -458,3 +458,57 @@ body.dark-mode .contact textarea {
   max-width: 780px;
   margin: 0 auto;
 }
+header nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+header nav a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 14px;
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  background: #fff8ed;
+  color: #29243a;
+  font-weight: 700;
+  font-size: 13px;
+  text-decoration: none !important;
+  box-shadow: 2px 2px 0 var(--ink);
+  transition: transform 0.12s ease, box-shadow 0.12s ease, background 0.12s ease;
+}
+
+header nav a:hover,
+header nav a:focus-visible {
+  transform: translate(-1px, -1px);
+  box-shadow: 3px 3px 0 var(--ink);
+  background: #ffe0e7;
+}
+
+header nav a:active {
+  transform: translate(2px, 2px);
+  box-shadow: 0 0 0 var(--ink);
+}
+
+header nav a[aria-current="page"] {
+  background: #fff0bb;
+}
+
+body.dark-mode header nav a {
+  background: #2f2942;
+  color: #fff8ed;
+  border-color: #fff8ed;
+  box-shadow: 2px 2px 0 #fff8ed;
+}
+
+body.dark-mode header nav a:hover,
+body.dark-mode header nav a:focus-visible {
+  background: #463c63;
+}
+
+body.dark-mode header nav a[aria-current="page"] {
+  background: #6b4c9a;
+}
